@@ -2,7 +2,21 @@
     "status": "success",
     "source": "BMKG",
     "location": "Menara Samawa, Pondok Kelapa, Jakarta Timur",
-    "updated_at": "2026-11-29T08:07:28+07:00",
-    "has_alert": false,
-    "items": []
+    "updated_at": "2026-11-29T16:15:28+07:00",
+    "has_alert": true,
+    "items": [
+        {
+            "title": "Hujan Lebat disertai Petir di Jakarta",
+            "event": "Hujan Lebat dan Petir",
+            "description": "Hujan lebat disertai petir akan terjadi pada 29 November 2026, 16:05 WIB di sebagian wilayah Jakarta, khususnya di BOJONGMANGU, CARIU, CIBARUSAH, JONGGOL, SERANG BARU, SUKAMAKMUR, TANJUNGSARI.\n Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.\n Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.\n Kondisi diperkirakan dapat berlangsung hingga 29 November 2026, 18:05 WIB.",
+            "area": "Jakarta",
+            "effective": "2026-11-29T16:05:00+07:00",
+            "expires": "2026-11-29T18:05:00+07:00",
+            "severity": "Moderate",
+            "urgency": "Immediate",
+            "certainty": "Observed",
+            "source": "BMKG",
+            "source_url": "https://nowcasting.bmkg.go.id/infografis/CJK/2026/11/29/infografis.jpg"
+        }
+    ]
 }
