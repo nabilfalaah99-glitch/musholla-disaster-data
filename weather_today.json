@@ -2,48 +2,40 @@
     "status": "success",
     "source": "Open-Meteo",
     "location": "Menara Samawa, Pondok Kelapa, Jakarta Timur",
-    "date": "2026-12-01",
-    "updated_at": "2026-12-01T19:03:06+07:00",
+    "date": "2026-12-03",
+    "updated_at": "2026-12-03T20:44:20+07:00",
     "items": [
         {
-            "time": "19:00",
-            "temperature": 25.8,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 90,
-            "humidity": 95
-        },
-        {
             "time": "20:00",
-            "temperature": 26,
+            "temperature": 27,
             "condition": "Berawan",
             "icon": "fa-cloud",
-            "rain_probability": 65,
-            "humidity": 95
+            "rain_probability": 70,
+            "humidity": 89
         },
         {
             "time": "21:00",
-            "temperature": 26,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 33,
-            "humidity": 92
+            "temperature": 26.8,
+            "condition": "Berawan sebagian",
+            "icon": "fa-cloud-sun",
+            "rain_probability": 55,
+            "humidity": 89
         },
         {
             "time": "22:00",
-            "temperature": 25.9,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 10,
-            "humidity": 91
+            "temperature": 26.5,
+            "condition": "Berawan sebagian",
+            "icon": "fa-cloud-sun",
+            "rain_probability": 43,
+            "humidity": 89
         },
         {
             "time": "23:00",
-            "temperature": 25.9,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 6,
-            "humidity": 90
+            "temperature": 26.3,
+            "condition": "Berawan sebagian",
+            "icon": "fa-cloud-sun",
+            "rain_probability": 35,
+            "humidity": 91
         }
     ]
 }
