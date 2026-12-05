@@ -1,10 +1,10 @@
 {
     "active": true,
     "status": "active",
-    "updated_at": "2026-11-28 09:15:37",
-    "last_checked_at": "2026-11-28 09:15:37",
+    "updated_at": "2026-12-05 10:21:57",
+    "last_checked_at": "2026-12-05 10:21:57",
     "discovery_hours": 504,
-    "total_videos": 11,
+    "total_videos": 13,
     "resolved_events": [],
     "items": [
         {
@@ -21,9 +21,9 @@
             "thumbnail": "https://i.ytimg.com/vi/0LoADSY11Vo/hqdefault.jpg",
             "published_at": "2026-07-13T12:35:27Z",
             "validated": true,
-            "recovery_status": "unknown",
+            "recovery_status": "ongoing",
             "added_at": "2026-11-17 15:51:04",
-            "recovery_checked_at": "2026-11-28 09:09:48"
+            "recovery_checked_at": "2026-12-05 10:19:43"
         },
         {
             "nama_bencana": "Gempa Bumi M 7,1 Maluku",
@@ -41,7 +41,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-17 15:51:04",
-            "recovery_checked_at": "2026-11-28 09:09:48"
+            "recovery_checked_at": "2026-12-05 10:19:43"
         },
         {
             "nama_bencana": "Gempa bumi",
@@ -57,9 +57,9 @@
             "thumbnail": "https://i.ytimg.com/vi/eAONGlvbSLQ/hqdefault.jpg",
             "published_at": "2026-08-15T01:13:29Z",
             "validated": true,
-            "recovery_status": "unknown",
+            "recovery_status": "ongoing",
             "added_at": "2026-11-18 15:51:18",
-            "recovery_checked_at": "2026-11-28 09:11:26"
+            "recovery_checked_at": "2026-12-05 10:21:04"
         },
         {
             "nama_bencana": "Erupsi gunung api",
@@ -75,9 +75,9 @@
             "thumbnail": "https://i.ytimg.com/vi/xXaPRmVlizY/hqdefault.jpg",
             "published_at": "2025-01-18T15:01:18Z",
             "validated": true,
-            "recovery_status": "ongoing",
+            "recovery_status": "unknown",
             "added_at": "2026-11-18 15:51:19",
-            "recovery_checked_at": "2026-11-28 09:12:16"
+            "recovery_checked_at": "2026-12-05 10:21:04"
         },
         {
             "nama_bencana": "Banjir",
@@ -95,7 +95,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-18 15:51:19",
-            "recovery_checked_at": "2026-11-28 09:12:56"
+            "recovery_checked_at": "2026-12-05 10:21:04"
         },
         {
             "nama_bencana": "Erupsi Gunung Karangetang",
@@ -113,7 +113,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-20 10:57:04",
-            "recovery_checked_at": "2026-11-28 09:13:53"
+            "recovery_checked_at": "2026-12-05 10:21:05"
         },
         {
             "nama_bencana": "Gempa Bumi Maluku Tenggara",
@@ -131,7 +131,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-20 10:57:04",
-            "recovery_checked_at": "2026-11-28 09:13:59"
+            "recovery_checked_at": "2026-12-05 10:21:05"
         },
         {
             "nama_bencana": "Erupsi Gunung Ibu",
@@ -147,9 +147,9 @@
             "thumbnail": "https://i.ytimg.com/vi/ZenGl8zZz2w/hqdefault.jpg",
             "published_at": "2026-09-01T14:37:54Z",
             "validated": true,
-            "recovery_status": "unknown",
+            "recovery_status": "ongoing",
             "added_at": "2026-11-21 09:02:48",
-            "recovery_checked_at": "2026-11-28 09:15:36"
+            "recovery_checked_at": "2026-12-05 10:21:41"
         },
         {
             "nama_bencana": "Gempa Bumi M 5,3 Waropen",
@@ -167,7 +167,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-21 09:02:48",
-            "recovery_checked_at": "2026-11-28 09:15:36"
+            "recovery_checked_at": "2026-12-05 10:21:42"
         },
         {
             "nama_bencana": "Longsor dan Banjir di Klungkung",
@@ -185,7 +185,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-24 08:36:15",
-            "recovery_checked_at": "2026-11-28 09:15:36"
+            "recovery_checked_at": "2026-12-05 10:21:42"
         },
         {
             "nama_bencana": "Erupsi Gunung Lewotobi Laki-laki",
@@ -201,9 +201,43 @@
             "thumbnail": "https://i.ytimg.com/vi/47EKVYMeRfQ/hqdefault.jpg",
             "published_at": "2026-08-27T05:00:42Z",
             "validated": true,
-            "recovery_status": "unknown",
+            "recovery_status": "ongoing",
             "added_at": "2026-11-24 08:36:15",
-            "recovery_checked_at": "2026-11-28 09:15:37"
+            "recovery_checked_at": "2026-12-05 10:21:56"
+        },
+        {
+            "nama_bencana": "Erupsi Gunung Semeru",
+            "lokasi": "Gunung Semeru",
+            "kategori": "erupsi gunung api",
+            "ringkasan": "Gunung Semeru mengalami erupsi dan menyemburkan kolom abu vulkanik setinggi hingga 900 meter.",
+            "youtube_id": "7cfry8FnlUY",
+            "video_id": "7cfry8FnlUY",
+            "judul_video": "NGERI! Detik-detik Erupsi Gunung Semeru Keluarkan Guguran Awan Panas | AKAP tvOne",
+            "channel": "tvOneNews",
+            "youtube_url": "https://www.youtube.com/watch?v=7cfry8FnlUY",
+            "embed_url": "https://www.youtube-nocookie.com/embed/7cfry8FnlUY",
+            "thumbnail": "https://i.ytimg.com/vi/7cfry8FnlUY/hqdefault.jpg",
+            "published_at": "2026-11-07T08:52:58Z",
+            "validated": true,
+            "recovery_status": "unknown",
+            "added_at": "2026-12-05 10:21:57"
+        },
+        {
+            "nama_bencana": "Banjir Pidie Jaya",
+            "lokasi": "Pidie Jaya, Aceh",
+            "kategori": "banjir",
+            "ringkasan": "Bencana banjir kembali merundung warga di wilayah Pidie Jaya, Aceh.",
+            "youtube_id": "vZ9xYIVaEnU",
+            "video_id": "vZ9xYIVaEnU",
+            "judul_video": "Peninjauan Banjir Pidie Jaya",
+            "channel": "Prokopim Pidie Jaya",
+            "youtube_url": "https://www.youtube.com/watch?v=vZ9xYIVaEnU",
+            "embed_url": "https://www.youtube-nocookie.com/embed/vZ9xYIVaEnU",
+            "thumbnail": "https://i.ytimg.com/vi/vZ9xYIVaEnU/hqdefault.jpg",
+            "published_at": "2025-11-29T07:49:57Z",
+            "validated": true,
+            "recovery_status": "unknown",
+            "added_at": "2026-12-05 10:21:57"
         }
     ]
 }
