@@ -3,103 +3,103 @@
     "source": "Open-Meteo",
     "location": "Menara Samawa, Pondok Kelapa, Jakarta Timur",
     "date": "2026-12-06",
-    "updated_at": "2026-12-06T00:25:42+07:00",
+    "updated_at": "2026-12-06T06:25:41+07:00",
     "items": [
         {
-            "time": "00:00",
-            "temperature": 26.6,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 35,
-            "humidity": 91
-        },
-        {
-            "time": "01:00",
-            "temperature": 26.3,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 24,
-            "humidity": 94
-        },
-        {
-            "time": "02:00",
-            "temperature": 26,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 20,
-            "humidity": 95
-        },
-        {
-            "time": "03:00",
-            "temperature": 25.5,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 19,
-            "humidity": 97
-        },
-        {
-            "time": "04:00",
-            "temperature": 25.3,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 18,
-            "humidity": 98
-        },
-        {
-            "time": "05:00",
-            "temperature": 25.3,
-            "condition": "Berawan sebagian",
-            "icon": "fa-cloud-sun",
-            "rain_probability": 13,
-            "humidity": 97
-        },
-        {
             "time": "06:00",
-            "temperature": 25.4,
-            "condition": "Cerah berawan",
-            "icon": "fa-cloud-sun",
-            "rain_probability": 8,
-            "humidity": 96
+            "temperature": 25.6,
+            "condition": "Berawan",
+            "icon": "fa-cloud",
+            "rain_probability": 0,
+            "humidity": 92
         },
         {
             "time": "07:00",
-            "temperature": 27.1,
-            "condition": "Cerah berawan",
-            "icon": "fa-cloud-sun",
-            "rain_probability": 4,
-            "humidity": 86
+            "temperature": 27.5,
+            "condition": "Berawan",
+            "icon": "fa-cloud",
+            "rain_probability": 0,
+            "humidity": 84
         },
         {
             "time": "08:00",
-            "temperature": 29.1,
-            "condition": "Cerah berawan",
-            "icon": "fa-cloud-sun",
-            "rain_probability": 1,
-            "humidity": 73
+            "temperature": 30.4,
+            "condition": "Berawan",
+            "icon": "fa-cloud",
+            "rain_probability": 0,
+            "humidity": 65
         },
         {
             "time": "09:00",
-            "temperature": 30.4,
-            "condition": "Gerimis ringan",
-            "icon": "fa-cloud-rain",
+            "temperature": 32.2,
+            "condition": "Berawan sebagian",
+            "icon": "fa-cloud-sun",
             "rain_probability": 0,
-            "humidity": 66
+            "humidity": 55
         },
         {
             "time": "10:00",
-            "temperature": 31.6,
-            "condition": "Cerah",
-            "icon": "fa-sun",
-            "rain_probability": 2,
-            "humidity": 62
+            "temperature": 33.4,
+            "condition": "Berawan sebagian",
+            "icon": "fa-cloud-sun",
+            "rain_probability": 0,
+            "humidity": 50
         },
         {
             "time": "11:00",
-            "temperature": 32.7,
-            "condition": "Cerah",
-            "icon": "fa-sun",
-            "rain_probability": 7,
+            "temperature": 34.2,
+            "condition": "Cerah berawan",
+            "icon": "fa-cloud-sun",
+            "rain_probability": 15,
+            "humidity": 47
+        },
+        {
+            "time": "12:00",
+            "temperature": 34.6,
+            "condition": "Gerimis ringan",
+            "icon": "fa-cloud-rain",
+            "rain_probability": 35,
+            "humidity": 46
+        },
+        {
+            "time": "13:00",
+            "temperature": 33.5,
+            "condition": "Hujan lokal ringan",
+            "icon": "fa-cloud-sun-rain",
+            "rain_probability": 53,
+            "humidity": 51
+        },
+        {
+            "time": "14:00",
+            "temperature": 32.8,
+            "condition": "Hujan lokal sedang",
+            "icon": "fa-cloud-showers-heavy",
+            "rain_probability": 67,
+            "humidity": 55
+        },
+        {
+            "time": "15:00",
+            "temperature": 32.8,
+            "condition": "Hujan lokal ringan",
+            "icon": "fa-cloud-sun-rain",
+            "rain_probability": 78,
             "humidity": 57
+        },
+        {
+            "time": "16:00",
+            "temperature": 32.4,
+            "condition": "Gerimis ringan",
+            "icon": "fa-cloud-rain",
+            "rain_probability": 82,
+            "humidity": 58
+        },
+        {
+            "time": "17:00",
+            "temperature": 31.9,
+            "condition": "Gerimis ringan",
+            "icon": "fa-cloud-rain",
+            "rain_probability": 73,
+            "humidity": 59
         }
     ]
 }
