@@ -2,77 +2,77 @@
     "status": "success",
     "source": "Open-Meteo",
     "location": "Menara Samawa, Pondok Kelapa, Jakarta Timur",
-    "updated_at": "2026-12-05T15:17:26+07:00",
+    "updated_at": "2026-12-06T00:25:42+07:00",
     "items": [
-        {
-            "date": "2026-12-05",
-            "day": "Sabtu",
-            "condition": "Hujan lokal sedang",
-            "icon": "fa-cloud-showers-heavy",
-            "temperature_min": 24.8,
-            "temperature_max": 34.2,
-            "rain_probability": 100,
-            "wind_speed": 9
-        },
         {
             "date": "2026-12-06",
             "day": "Minggu",
-            "condition": "Hujan lokal ringan",
-            "icon": "fa-cloud-sun-rain",
-            "temperature_min": 24.6,
-            "temperature_max": 32.9,
-            "rain_probability": 100,
-            "wind_speed": 9
+            "condition": "Gerimis",
+            "icon": "fa-cloud-rain",
+            "temperature_min": 25.2,
+            "temperature_max": 34.1,
+            "rain_probability": 80,
+            "wind_speed": 8.5
         },
         {
             "date": "2026-12-07",
             "day": "Senin",
             "condition": "Badai petir",
             "icon": "fa-cloud-bolt",
-            "temperature_min": 25,
-            "temperature_max": 30.8,
+            "temperature_min": 25.2,
+            "temperature_max": 32.3,
             "rain_probability": 100,
-            "wind_speed": 8.7
+            "wind_speed": 13.9
         },
         {
             "date": "2026-12-08",
             "day": "Selasa",
-            "condition": "Hujan lokal ringan",
-            "icon": "fa-cloud-sun-rain",
-            "temperature_min": 24.8,
-            "temperature_max": 30.6,
-            "rain_probability": 94,
-            "wind_speed": 9.6
+            "condition": "Badai petir",
+            "icon": "fa-cloud-bolt",
+            "temperature_min": 24.2,
+            "temperature_max": 30.8,
+            "rain_probability": 96,
+            "wind_speed": 6.8
         },
         {
             "date": "2026-12-09",
             "day": "Rabu",
-            "condition": "Gerimis",
-            "icon": "fa-cloud-rain",
-            "temperature_min": 24,
+            "condition": "Gerimis lebat",
+            "icon": "fa-cloud-showers-heavy",
+            "temperature_min": 24.7,
             "temperature_max": 32.4,
-            "rain_probability": 94,
-            "wind_speed": 4.2
+            "rain_probability": 97,
+            "wind_speed": 5.2
         },
         {
             "date": "2026-12-10",
             "day": "Kamis",
             "condition": "Hujan lokal ringan",
             "icon": "fa-cloud-sun-rain",
-            "temperature_min": 24,
-            "temperature_max": 31.5,
+            "temperature_min": 24.2,
+            "temperature_max": 31,
             "rain_probability": 98,
-            "wind_speed": 7.1
+            "wind_speed": 6.3
         },
         {
             "date": "2026-12-11",
             "day": "Jumat",
             "condition": "Hujan lokal ringan",
             "icon": "fa-cloud-sun-rain",
-            "temperature_min": 24.1,
-            "temperature_max": 32,
+            "temperature_min": 23.9,
+            "temperature_max": 31.9,
             "rain_probability": 100,
-            "wind_speed": 9.3
+            "wind_speed": 9.2
+        },
+        {
+            "date": "2026-12-12",
+            "day": "Sabtu",
+            "condition": "Gerimis lebat",
+            "icon": "fa-cloud-showers-heavy",
+            "temperature_min": 24.7,
+            "temperature_max": 31.8,
+            "rain_probability": 100,
+            "wind_speed": 7.6
         }
     ]
 }
