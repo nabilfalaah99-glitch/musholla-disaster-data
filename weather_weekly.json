@@ -2,77 +2,77 @@
     "status": "success",
     "source": "Open-Meteo",
     "location": "Menara Samawa, Pondok Kelapa, Jakarta Timur",
-    "updated_at": "2026-12-08T22:19:11+07:00",
+    "updated_at": "2026-12-09T08:25:08+07:00",
     "items": [
-        {
-            "date": "2026-12-08",
-            "day": "Selasa",
-            "condition": "Badai petir",
-            "icon": "fa-cloud-bolt",
-            "temperature_min": 25.6,
-            "temperature_max": 32.5,
-            "rain_probability": 99,
-            "wind_speed": 10.8
-        },
         {
             "date": "2026-12-09",
             "day": "Rabu",
-            "condition": "Badai petir",
-            "icon": "fa-cloud-bolt",
-            "temperature_min": 25.2,
-            "temperature_max": 30.8,
-            "rain_probability": 98,
-            "wind_speed": 6.5
+            "condition": "Hujan lokal sedang",
+            "icon": "fa-cloud-showers-heavy",
+            "temperature_min": 25.8,
+            "temperature_max": 33.3,
+            "rain_probability": 95,
+            "wind_speed": 6.1
         },
         {
             "date": "2026-12-10",
             "day": "Kamis",
-            "condition": "Hujan lokal sedang",
-            "icon": "fa-cloud-showers-heavy",
-            "temperature_min": 24.4,
-            "temperature_max": 31.6,
-            "rain_probability": 98,
-            "wind_speed": 11.2
-        },
-        {
-            "date": "2026-12-11",
-            "day": "Jumat",
-            "condition": "Hujan lokal ringan",
-            "icon": "fa-cloud-sun-rain",
-            "temperature_min": 24.1,
-            "temperature_max": 31.9,
+            "condition": "Badai petir",
+            "icon": "fa-cloud-bolt",
+            "temperature_min": 24.5,
+            "temperature_max": 30.9,
             "rain_probability": 100,
             "wind_speed": 9.3
         },
         {
+            "date": "2026-12-11",
+            "day": "Jumat",
+            "condition": "Badai petir",
+            "icon": "fa-cloud-bolt",
+            "temperature_min": 24.4,
+            "temperature_max": 31.6,
+            "rain_probability": 100,
+            "wind_speed": 8.6
+        },
+        {
             "date": "2026-12-12",
             "day": "Sabtu",
-            "condition": "Hujan lokal ringan",
-            "icon": "fa-cloud-sun-rain",
-            "temperature_min": 23.9,
-            "temperature_max": 32,
-            "rain_probability": 100,
-            "wind_speed": 6.7
+            "condition": "Hujan lokal sedang",
+            "icon": "fa-cloud-showers-heavy",
+            "temperature_min": 24.3,
+            "temperature_max": 31.8,
+            "rain_probability": 96,
+            "wind_speed": 8.1
         },
         {
             "date": "2026-12-13",
             "day": "Minggu",
-            "condition": "Hujan lokal ringan",
-            "icon": "fa-cloud-sun-rain",
+            "condition": "Badai petir",
+            "icon": "fa-cloud-bolt",
             "temperature_min": 23.9,
             "temperature_max": 30.2,
-            "rain_probability": 100,
-            "wind_speed": 3.8
+            "rain_probability": 99,
+            "wind_speed": 5
         },
         {
             "date": "2026-12-14",
             "day": "Senin",
-            "condition": "Gerimis",
-            "icon": "fa-cloud-rain",
-            "temperature_min": 24.1,
-            "temperature_max": 30.5,
-            "rain_probability": 97,
-            "wind_speed": 7
+            "condition": "Hujan lokal sedang",
+            "icon": "fa-cloud-showers-heavy",
+            "temperature_min": 24.3,
+            "temperature_max": 29.8,
+            "rain_probability": 99,
+            "wind_speed": 6.7
+        },
+        {
+            "date": "2026-12-15",
+            "day": "Selasa",
+            "condition": "Hujan lokal sedang",
+            "icon": "fa-cloud-showers-heavy",
+            "temperature_min": 23.7,
+            "temperature_max": 30.8,
+            "rain_probability": 96,
+            "wind_speed": 6.2
         }
     ]
 }
