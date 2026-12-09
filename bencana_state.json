@@ -1,10 +1,10 @@
 {
     "active": true,
     "status": "active",
-    "updated_at": "2026-12-06 17:56:43",
-    "last_checked_at": "2026-12-06 17:56:43",
+    "updated_at": "2026-12-09 13:39:22",
+    "last_checked_at": "2026-12-09 13:39:22",
     "discovery_hours": 504,
-    "total_videos": 16,
+    "total_videos": 17,
     "resolved_events": [],
     "items": [
         {
@@ -23,7 +23,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-17 15:51:04",
-            "recovery_checked_at": "2026-12-06 17:45:10"
+            "recovery_checked_at": "2026-12-09 13:27:01"
         },
         {
             "nama_bencana": "Gempa Bumi M 7,1 Maluku",
@@ -41,7 +41,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-17 15:51:04",
-            "recovery_checked_at": "2026-12-06 17:45:11"
+            "recovery_checked_at": "2026-12-09 13:27:01"
         },
         {
             "nama_bencana": "Gempa bumi",
@@ -57,9 +57,9 @@
             "thumbnail": "https://i.ytimg.com/vi/eAONGlvbSLQ/hqdefault.jpg",
             "published_at": "2026-08-15T01:13:29Z",
             "validated": true,
-            "recovery_status": "ongoing",
+            "recovery_status": "unknown",
             "added_at": "2026-11-18 15:51:18",
-            "recovery_checked_at": "2026-12-06 17:45:40"
+            "recovery_checked_at": "2026-12-09 13:29:22"
         },
         {
             "nama_bencana": "Erupsi gunung api",
@@ -77,7 +77,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-18 15:51:19",
-            "recovery_checked_at": "2026-12-06 17:45:40"
+            "recovery_checked_at": "2026-12-09 13:29:22"
         },
         {
             "nama_bencana": "Banjir",
@@ -95,7 +95,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-18 15:51:19",
-            "recovery_checked_at": "2026-12-06 17:47:18"
+            "recovery_checked_at": "2026-12-09 13:31:02"
         },
         {
             "nama_bencana": "Erupsi Gunung Karangetang",
@@ -111,9 +111,9 @@
             "thumbnail": "https://i.ytimg.com/vi/duZJUszCF_I/hqdefault.jpg",
             "published_at": "2015-05-09T02:43:50Z",
             "validated": true,
-            "recovery_status": "ongoing",
+            "recovery_status": "unknown",
             "added_at": "2026-11-20 10:57:04",
-            "recovery_checked_at": "2026-12-06 17:48:30"
+            "recovery_checked_at": "2026-12-09 13:32:41"
         },
         {
             "nama_bencana": "Gempa Bumi Maluku Tenggara",
@@ -131,7 +131,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-20 10:57:04",
-            "recovery_checked_at": "2026-12-06 17:48:30"
+            "recovery_checked_at": "2026-12-09 13:32:41"
         },
         {
             "nama_bencana": "Erupsi Gunung Ibu",
@@ -149,7 +149,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-21 09:02:48",
-            "recovery_checked_at": "2026-12-06 17:50:52"
+            "recovery_checked_at": "2026-12-09 13:34:18"
         },
         {
             "nama_bencana": "Gempa Bumi M 5,3 Waropen",
@@ -167,7 +167,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-21 09:02:48",
-            "recovery_checked_at": "2026-12-06 17:50:52"
+            "recovery_checked_at": "2026-12-09 13:34:18"
         },
         {
             "nama_bencana": "Longsor dan Banjir di Klungkung",
@@ -185,7 +185,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-24 08:36:15",
-            "recovery_checked_at": "2026-12-06 17:50:52"
+            "recovery_checked_at": "2026-12-09 13:34:18"
         },
         {
             "nama_bencana": "Erupsi Gunung Lewotobi Laki-laki",
@@ -203,7 +203,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-11-24 08:36:15",
-            "recovery_checked_at": "2026-12-06 17:52:30"
+            "recovery_checked_at": "2026-12-09 13:34:25"
         },
         {
             "nama_bencana": "Erupsi Gunung Semeru",
@@ -221,7 +221,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-12-05 10:21:57",
-            "recovery_checked_at": "2026-12-06 17:54:51"
+            "recovery_checked_at": "2026-12-09 13:34:32"
         },
         {
             "nama_bencana": "Banjir Pidie Jaya",
@@ -239,7 +239,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-12-05 10:21:57",
-            "recovery_checked_at": "2026-12-06 17:55:45"
+            "recovery_checked_at": "2026-12-09 13:35:23"
         },
         {
             "nama_bencana": "Banjir di Pidie Jaya",
@@ -257,7 +257,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-12-05 19:26:36",
-            "recovery_checked_at": "2026-12-06 17:56:37"
+            "recovery_checked_at": "2026-12-09 13:37:44"
         },
         {
             "nama_bencana": "Tanah Longsor di Banjarnegara",
@@ -275,7 +275,7 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-12-05 19:26:36",
-            "recovery_checked_at": "2026-12-06 17:56:43"
+            "recovery_checked_at": "2026-12-09 13:39:21"
         },
         {
             "nama_bencana": "Gempa Bumi Magnitudo 5,2",
@@ -293,7 +293,24 @@
             "validated": true,
             "recovery_status": "unknown",
             "added_at": "2026-12-06 03:52:16",
-            "recovery_checked_at": "2026-12-06 17:56:43"
+            "recovery_checked_at": "2026-12-09 13:39:21"
+        },
+        {
+            "nama_bencana": "Banjir dan Tanah Longsor di Aceh",
+            "lokasi": "Provinsi Aceh (termasuk Kabupaten Bener Meriah)",
+            "kategori": "banjir",
+            "ringkasan": "Wilayah Aceh menyatakan keadaan darurat akibat bencana banjir dan tanah longsor yang melanda, dengan salah satu daerah terdampak adalah Kabupaten Bener Meriah yang kembali terendam banjir.",
+            "youtube_id": "n6gZK5idk4M",
+            "video_id": "n6gZK5idk4M",
+            "judul_video": "LIVE: Banjir Bandang Landa Bener Meriah Aceh, Jembatan Lampahan Tertutup Lumpur hingga Putus Akses",
+            "channel": "Tribun Jateng",
+            "youtube_url": "https://www.youtube.com/watch?v=n6gZK5idk4M",
+            "embed_url": "https://www.youtube-nocookie.com/embed/n6gZK5idk4M",
+            "thumbnail": "https://i.ytimg.com/vi/n6gZK5idk4M/hqdefault.jpg",
+            "published_at": "2026-12-07T06:52:29Z",
+            "validated": true,
+            "recovery_status": "unknown",
+            "added_at": "2026-12-09 13:39:22"
         }
     ]
 }
