@@ -2,34 +2,7 @@
     "status": "success",
     "source": "BMKG",
     "location": "Menara Samawa, Pondok Kelapa, Jakarta Timur",
-    "updated_at": "2026-12-11T17:33:52+07:00",
-    "has_alert": true,
-    "items": [
-        {
-            "title": "Hujan Lebat disertai Petir di Bengkulu",
-            "event": "Hujan Lebat dan Petir",
-            "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 17:00 WIB di sebagian wilayah Bengkulu, khususnya di AIR PADANG, AIR RAMI, ARMA JAYA, BANG HAJI, BATIK NAU, BINGIN KUNING, GADING CEMPAKA, GIRI MULYA, HULU PALIK, ILIR TALO, KAMPUNG MELAYU, KARANG TINGGI, KAUR UTARA, KELAM TENGAH, KERKAP, KETAHUN, KINAL, KOTA ARGA MAKMUR, KOTA MANNA, LEBONG SAKTI, LEBONG SELATAN, LEBONG TENGAH, LUAS, LUNGKANG KULE, MALIN DEMAN, MARGA SAKTI SEBELAT, MERIGI KELINDANG, MERIGI SAKTI, MUARA SAHUNG, NAPAL PUTIH, PADANG GUCI HILIR, PADANG GUCI HULU, PADANG JAYA, PAGAR JATI, PEMATANG TIGA, PINANG RAYA, PINO RAYA, PONDOK KELAPA, PONDOK KUBANG, PONDOK SUGUH, SELEBAR, SELUMA, SELUMA BARAT, SELUMA TIMUR, SELUMA UTARA, SEMIDANG ALAS, SEMIDANG ALAS MARAS, SUKARAJA, SUNGAI RUMBAI, SUNGAI SERUT, TABA PENANJUNG, TALANG EMPAT, TALO, TALO KECIL, TANJUNG KEMUNING, TETAP, TOPOS, ULOK KUPAI, ULU MANNA, ULU TALO.\n Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.\n Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.\n Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 19:00 WIB.",
-            "area": "Bengkulu",
-            "effective": "2026-12-11T17:00:00+07:00",
-            "expires": "2026-12-11T19:00:00+07:00",
-            "severity": "Moderate",
-            "urgency": "Immediate",
-            "certainty": "Observed",
-            "source": "BMKG",
-            "source_url": "https://nowcasting.bmkg.go.id/infografis/CBK/2026/12/11/infografis.jpg"
-        },
-        {
-            "title": "Hujan Lebat disertai Petir di Jakarta",
-            "event": "Hujan Lebat dan Petir",
-            "description": "Hujan lebat disertai petir akan terjadi pada 11 December 2026, 16:40 WIB di sebagian wilayah Jakarta, khususnya di CIBITUNG, CIKARANG BARAT, CIKARANG SELATAN, JONGGOL, PEBAYURAN, SERANG BARU, SETU, TAMBELANG, TAMBUN SELATAN, TANJUNGSARI.\n Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.\n Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.\n Kondisi diperkirakan dapat berlangsung hingga 11 December 2026, 18:30 WIB.",
-            "area": "Jakarta",
-            "effective": "2026-12-11T16:40:00+07:00",
-            "expires": "2026-12-11T18:30:00+07:00",
-            "severity": "Moderate",
-            "urgency": "Immediate",
-            "certainty": "Observed",
-            "source": "BMKG",
-            "source_url": "https://nowcasting.bmkg.go.id/infografis/CJK/2026/12/11/infografis.jpg"
-        }
-    ]
+    "updated_at": "2026-12-12T11:01:53+07:00",
+    "has_alert": false,
+    "items": []
 }
