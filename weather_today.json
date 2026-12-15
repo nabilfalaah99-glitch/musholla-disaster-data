@@ -2,32 +2,56 @@
     "status": "success",
     "source": "Open-Meteo",
     "location": "Menara Samawa, Pondok Kelapa, Jakarta Timur",
-    "date": "2026-12-14",
-    "updated_at": "2026-12-14T21:46:14+07:00",
+    "date": "2026-12-15",
+    "updated_at": "2026-12-15T18:55:34+07:00",
     "items": [
         {
+            "time": "18:00",
+            "temperature": 25.5,
+            "condition": "Hujan lokal sedang",
+            "icon": "fa-cloud-showers-heavy",
+            "rain_probability": 97,
+            "humidity": 94
+        },
+        {
+            "time": "19:00",
+            "temperature": 25.6,
+            "condition": "Hujan lokal sedang",
+            "icon": "fa-cloud-showers-heavy",
+            "rain_probability": 92,
+            "humidity": 96
+        },
+        {
+            "time": "20:00",
+            "temperature": 25.8,
+            "condition": "Gerimis ringan",
+            "icon": "fa-cloud-rain",
+            "rain_probability": 81,
+            "humidity": 96
+        },
+        {
             "time": "21:00",
-            "temperature": 26,
+            "temperature": 25.8,
             "condition": "Berawan",
             "icon": "fa-cloud",
-            "rain_probability": 42,
-            "humidity": 94
+            "rain_probability": 67,
+            "humidity": 97
         },
         {
             "time": "22:00",
-            "temperature": 25.9,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 27,
-            "humidity": 94
+            "temperature": 25.7,
+            "condition": "Berawan sebagian",
+            "icon": "fa-cloud-sun",
+            "rain_probability": 53,
+            "humidity": 97
         },
         {
             "time": "23:00",
-            "temperature": 25.7,
-            "condition": "Berawan",
-            "icon": "fa-cloud",
-            "rain_probability": 23,
-            "humidity": 96
+            "temperature": 25.5,
+            "condition": "Gerimis ringan",
+            "icon": "fa-cloud-rain",
+            "rain_probability": 41,
+            "humidity": 98
         }
     ]
 }
