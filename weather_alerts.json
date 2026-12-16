@@ -2,21 +2,34 @@
     "status": "success",
     "source": "BMKG",
     "location": "Menara Samawa, Pondok Kelapa, Jakarta Timur",
-    "updated_at": "2026-12-15T18:55:35+07:00",
+    "updated_at": "2026-12-16T12:48:44+07:00",
     "has_alert": true,
     "items": [
         {
             "title": "Hujan Lebat disertai Petir di Jakarta",
             "event": "Hujan Lebat dan Petir",
-            "description": "Hujan lebat disertai petir akan terjadi pada 15 December 2026, 17:30 WIB di sebagian wilayah Jakarta, khususnya di BOGOR BARAT, BOGOR SELATAN, BOGOR TENGAH, BOGOR TIMUR, BOGOR UTARA, CIAMPEA, CIBUNGBULANG, CIGUDEG, CIMANGGIS, CIOMAS, CIPAYUNG, CIRACAS, DRAMAGA, GUNUNG PUTRI, JASINGA, JATI SEMPURNA, PARUNG PANJANG, SUKARAJA, TANAH SAREAL, TANJUNGSARI, TAPOS, TENJO.\n Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.\n Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.\n Kondisi diperkirakan dapat berlangsung hingga 15 December 2026, 19:20 WIB.",
+            "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 12:40 WIB di sebagian wilayah Jakarta, khususnya di BALARAJA, CARINGIN, CIAWI, CIBUNGBULANG, CIKARANG PUSAT, CIKARANG SELATAN, CIPUTAT TIMUR, CISARUA, JAYANTI, KEBAYORAN LAMA, LARANGAN, LEUWILIANG, MEGAMENDUNG, PAMIJAHAN, PESANGGRAHAN, PONDOK AREN, RUMPIN, SUKAMAKMUR, TANJUNGSARI, TIGARAKSA.\n Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.\n Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.\n Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 14:30 WIB.",
             "area": "Jakarta",
-            "effective": "2026-12-15T17:30:00+07:00",
-            "expires": "2026-12-15T19:20:00+07:00",
+            "effective": "2026-12-16T12:40:00+07:00",
+            "expires": "2026-12-16T14:30:00+07:00",
             "severity": "Moderate",
             "urgency": "Immediate",
             "certainty": "Observed",
             "source": "BMKG",
-            "source_url": "https://nowcasting.bmkg.go.id/infografis/CJK/2026/12/15/infografis.jpg"
+            "source_url": "https://nowcasting.bmkg.go.id/infografis/CJK/2026/12/16/infografis.jpg"
+        },
+        {
+            "title": "Hujan Lebat disertai Petir di Jakarta",
+            "event": "Hujan Lebat dan Petir",
+            "description": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 11:55 WIB di sebagian wilayah Jakarta, khususnya di CIKARANG PUSAT, CIKARANG SELATAN, CISARUA, PAMIJAHAN, SUKAMAKMUR, TANJUNGSARI.\n Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.\n Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.\n Kondisi diperkirakan dapat berlangsung hingga 16 December 2026, 14:15 WIB.",
+            "area": "Jakarta",
+            "effective": "2026-12-16T11:55:00+07:00",
+            "expires": "2026-12-16T14:15:00+07:00",
+            "severity": "Moderate",
+            "urgency": "Immediate",
+            "certainty": "Observed",
+            "source": "BMKG",
+            "source_url": "https://nowcasting.bmkg.go.id/infografis/CJK/2026/12/16/infografis.jpg"
         }
     ]
 }
