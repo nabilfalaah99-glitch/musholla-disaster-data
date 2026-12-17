@@ -2,7 +2,21 @@
     "status": "success",
     "source": "BMKG",
     "location": "Menara Samawa, Pondok Kelapa, Jakarta Timur",
-    "updated_at": "2026-12-17T10:27:39+07:00",
-    "has_alert": false,
-    "items": []
+    "updated_at": "2026-12-17T17:26:43+07:00",
+    "has_alert": true,
+    "items": [
+        {
+            "title": "Hujan Lebat disertai Petir di Jakarta",
+            "event": "Hujan Lebat dan Petir",
+            "description": "Hujan lebat disertai petir akan terjadi pada 17 December 2026, 15:20 WIB di sebagian wilayah Jakarta, khususnya di BABAKAN MADANG, CILANDAK, CITEUREUP, KARAWACI, KEBAYORAN LAMA, NANGGUNG, PASAR MINGGU.\n Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal.\n Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar ruangan, serta mengambil langkah-langkah pencegahan yang diperlukan guna menjaga keselamatan.\n Kondisi diperkirakan dapat berlangsung hingga 17 December 2026, 18:00 WIB.",
+            "area": "Jakarta",
+            "effective": "2026-12-17T15:20:00+07:00",
+            "expires": "2026-12-17T18:00:00+07:00",
+            "severity": "Moderate",
+            "urgency": "Immediate",
+            "certainty": "Observed",
+            "source": "BMKG",
+            "source_url": "https://nowcasting.bmkg.go.id/infografis/CJK/2026/12/17/infografis.jpg"
+        }
+    ]
 }
